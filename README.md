@@ -16,4 +16,4 @@ A minimal black-and-white photography portfolio built with HTML, CSS, and JavaSc
 
 ## Run locally
 
-Open `index.html` in a web browser.
+Open `https://priyography.vercel.app/` in a web browser.
