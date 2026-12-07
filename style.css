@@ -330,11 +330,24 @@ h1 {
   transform: translateY(-3px);
 }
 
+.social-caption {
+  margin: 24px 0 0;
+  color: var(--muted);
+  font-family: "Times New Roman", Times, serif;
+  font-size: .9rem;
+}
+
+.social-caption a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .social-links {
   display: flex;
   justify-content: center;
   gap: 14px;
-  margin-top: 28px;
+  margin-top: 14px;
 }
 
 .social-link {
