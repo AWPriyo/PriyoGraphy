@@ -4,7 +4,7 @@ A minimal black-and-white photography portfolio built with HTML, CSS, and JavaSc
 
 ## Preview
 
-![PriyoGraphy website preview](Images/SS1.png)
+![PriyoGraphy website preview](Images/SS2.png)
 
 ## Features
 

@@ -55,7 +55,7 @@ document.querySelector(".slideshow").addEventListener("mouseleave", startSlidesh
 const albumImages = Array.from({ length: 33 }, (_, index) => {
   const photoNumber = String(index + 1).padStart(2, "0");
   return {
-    src: `Images/capstone-defence-day-${photoNumber}.png`,
+    src: `Images/Capstone%20Defence/capstone-defence-day-${photoNumber}.png`,
     alt: `Capstone Defence Day photo ${index + 1}`
   };
 });
