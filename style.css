@@ -337,12 +337,6 @@ h1 {
   font-size: .9rem;
 }
 
-.social-caption a {
-  color: var(--ink);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .social-links {
   display: flex;
   justify-content: center;
