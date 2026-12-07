@@ -304,7 +304,55 @@ h1 {
 }
 
 .albums-section {
-  min-height: 100svh;
+  width: min(100% - 14.4%, 1120px);
+  margin: 0 auto;
+  padding: 130px 0;
+}
+
+.album-header {
+  margin-bottom: 48px;
+}
+
+.album-header .eyebrow {
+  color: var(--muted);
+}
+
+.album-header h2 {
+  max-width: none;
+  font-size: clamp(2.5rem, 5vw, 4.6rem);
+  line-height: 1.08;
+}
+
+.album-description {
+  margin: 18px 0 0;
+  color: #595959;
+  font-size: .95rem;
+  line-height: 1.7;
+}
+
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.album-photo {
+  overflow: hidden;
+  aspect-ratio: 1;
+  margin: 0;
+  background: #eee;
+}
+
+.album-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.album-photo:hover img {
+  transform: scale(1.04);
 }
 
 .contact-section {
@@ -462,6 +510,16 @@ h1 {
     padding: 95px 0;
   }
 
+  .albums-section {
+    width: 84%;
+    padding: 95px 0;
+  }
+
+  .album-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
   .about-section {
     grid-template-columns: 1fr;
     gap: 26px;
@@ -501,6 +559,11 @@ h1 {
 
   .hero {
     padding-top: 48px;
+  }
+
+  .album-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
   }
 
   .site-footer {
